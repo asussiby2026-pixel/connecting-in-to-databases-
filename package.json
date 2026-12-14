@@ -1,0 +1,10 @@
+{
+  "name": "sqlite-dml-demo",
+  "version": "1.0.0",
+  "description": "Self-contained SQLite database setup and DML implementation using Node.js built-in node:sqlite",
+  "main": "db.js",
+  "scripts": {
+    "start": "node demo.js",
+    "test": "node --test demo.test.js"
+  }
+}
